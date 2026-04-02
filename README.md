@@ -1,4 +1,6 @@
-# Codex Vibe Coding CC Enhanced
+# codex-vibecoding-claudecode-enhanced
+
+Repository for the `codex-vibecoding-cc-enhanced` skill.
 
 Improve Codex for long-running, high-iteration, tool-heavy "vibe coding" workflows.
 
@@ -65,9 +67,15 @@ Use $codex-vibecoding-cc-enhanced to turn Claude Code's vibe coding advantages i
 用 $codex-vibecoding-cc-enhanced 设计 Codex 在长会话和高频工具调用下的运行时增强方案。
 ```
 
-## Naming Note
+## Names
 
-The canonical skill id is now:
+Repository name:
+
+```text
+codex-vibecoding-claudecode-enhanced
+```
+
+Canonical skill id:
 
 ```text
 codex-vibecoding-cc-enhanced
