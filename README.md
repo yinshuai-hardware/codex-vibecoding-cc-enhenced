@@ -1,81 +1,94 @@
 # Codex Vibe Coding CC Enhanced
 
-## 作用
+Improve Codex for long-running, high-iteration, tool-heavy "vibe coding" workflows.
 
-这个 skill 专门服务于一个目标：提升 Codex 在 `vibe coding` 场景下的表现。
+This skill is designed for work about Codex itself: runtime behavior, recovery, transcript durability, tool repair, and interaction flow. It is not meant for ordinary product or business-repo coding tasks.
 
-这里的 `vibe coding`，指的是：
+## 中文简介
+
+这个 skill 面向一种很具体的目标：让 Codex 在 `vibe coding` 场景里更稳、更顺、更能恢复。
+
+这里的 `vibe coding` 指的是：
 - 长时间连续对话式开发
-- 高频试错
-- 工具调用很多
+- 高频试错和快速改动
+- 工具调用很多，但用户不希望被日志淹没
 - 边聊边改、边跑边修
-- 用户更在意流畅感、不中断感和可恢复性
+- 更重视流畅感、不中断感和可恢复性
 
-这个 skill 会把 Claude Code 在这些场景下更强的地方，翻译成适合 Codex 的增强方案，而不是简单照抄 Claude Code 的产品外壳。
+这个 skill 不主张直接照抄 Claude Code 的表层形式，而是把它在这些场景下更强的机制，翻译成适合 Codex 的增强方案。
 
-## 适用场景
+## What It Does
 
-在这些情况下使用它：
-- 你想分析 Claude Code 在 vibe coding 上哪些地方比 Codex 更强
-- 你想为 Codex 设计更适合长会话、高频试错的 runtime 机制
-- 你想把 Claude Code 的优势沉淀成 Codex 的路线图、skill、spec 或实现计划
-- 你想减少 Codex 在 vibe coding 中的打断感、噪声和脆弱性
+The skill helps translate Claude Code's strengths in vibe coding into Codex-native improvements, such as:
+- `transcript durability`
+- `tool-result repair`
+- `deliverable result state machine`
+- `aggregated tool views`
+- `file freshness / restore`
+- `top-level render policy`
+- `worker continuity`
+- `provider-aware capability gating`
 
-不要在这些情况下使用它：
-- 普通业务仓库开发
-- 普通页面/接口/脚本实现
-- 与 Codex 自身能力无关的项目任务
+Typical outputs include:
+- prioritized upgrade roadmaps
+- runtime specs
+- comparison summaries
+- implementation-oriented design notes
+- reusable Codex-facing skill ideas
 
-## 核心关注点
+## When To Use It
 
-默认优先级是：
-1. `transcript durability`
-2. `tool-result repair`
-3. `deliverable result state machine`
-4. `aggregated tool views`
-5. `file freshness / restore`
-6. `top-level render policy`
-7. `worker continuity`
-8. `provider-aware capability gating`
+Use it when you want to:
+- compare Codex and Claude Code in long-session, high-feedback-loop workflows
+- design runtime improvements for Codex itself
+- turn product observations into concrete skill/spec/roadmap proposals
+- reduce interruption, fragility, and noise in Codex-heavy workflows
 
-## 使用方法
+Do not use it for:
+- ordinary application feature work
+- typical frontend/backend/script tasks
+- business-repo implementation unrelated to Codex capabilities
 
-在 Codex App 里直接调用：
+## Usage
 
-```text
-用 $codex-vibecoding-cc-enhenced 把 Claude Code 在 vibe coding 上的优势翻译成 Codex-native 增强方案。
-```
-
-更具体的例子：
-
-```text
-用 $codex-vibecoding-cc-enhenced 生成一份面向 vibe coding 的 Codex 提升优先级清单。
-```
+Call the skill in Codex App with prompts like:
 
 ```text
-用 $codex-vibecoding-cc-enhenced 设计 Codex 在长会话和高频工具调用下的运行时增强方案。
+Use $codex-vibecoding-cc-enhanced to turn Claude Code's vibe coding advantages into Codex-native improvements.
 ```
 
 ```text
-用 $codex-vibecoding-cc-enhenced 比较 Codex 和 Claude Code 在 vibe coding 上的差距，并输出可执行改进建议。
+用 $codex-vibecoding-cc-enhanced 生成一份面向 vibe coding 的 Codex 提升优先级清单。
 ```
 
-## 默认输出风格
+```text
+用 $codex-vibecoding-cc-enhanced 设计 Codex 在长会话和高频工具调用下的运行时增强方案。
+```
 
-这个 skill 默认会：
-- 优先输出 Codex-native 机制，而不是泛泛比较
-- 优先给出实现方向，而不是空泛结论
-- 优先关注连续性、恢复能力、流畅感、低噪声
-- 尽量保留 Codex 自身优势，例如 plan/approval/delegation 的清晰度
+## Naming Note
 
-## 文件说明
+The canonical skill id is now:
 
-- `SKILL.md`：skill 主规则
-- `agents/openai.yaml`：Codex App 展示名称、简介和默认提示
-- `references/vibe-coding-gaps.md`：Claude Code 在 vibe coding 上更强的关键点
-- `references/upgrade-patterns.md`：把这些优点转成 Codex 增强方案的建议模式
+```text
+codex-vibecoding-cc-enhanced
+```
 
-## 当前状态
+Earlier drafts used the misspelled form:
 
-- 已通过 `skill-creator` 的官方基础校验
-- 可直接被 Codex App 发现和使用
+```text
+codex-vibecoding-cc-enhenced
+```
+
+If you are upgrading from an older local install, update both the folder name and any prompt references to the corrected `enhanced` spelling.
+
+## Repository Layout
+
+- `SKILL.md`: primary skill instructions
+- `agents/openai.yaml`: display metadata and default prompt
+- `references/vibe-coding-gaps.md`: key gaps and opportunities in vibe coding
+- `references/upgrade-patterns.md`: suggested translation patterns for Codex-native improvements
+
+## Status
+
+- validated with the baseline `skill-creator` flow
+- ready to be discovered and used in Codex App

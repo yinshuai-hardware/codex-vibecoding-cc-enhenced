@@ -1,5 +1,5 @@
 ---
-name: codex-vibecoding-cc-enhenced
+name: codex-vibecoding-cc-enhanced
 description: 用于提升 Codex 在 vibe coding 场景下的能力，尤其适合比较 Codex 与 Claude Code 在长会话、高频试错、工具噪声、恢复能力和协作流畅度上的差异，并把 Claude Code 的优势翻译成 Codex-facing skill、spec、roadmap 或实现计划。Do not use for ordinary business repo work.
 ---
 

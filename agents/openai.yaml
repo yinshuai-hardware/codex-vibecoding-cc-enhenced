@@ -1,4 +1,4 @@
 interface:
   display_name: "Codex Vibe Coding 增强"
   short_description: "把 Claude Code 优点转成 Codex vibe coding 增强"
-  default_prompt: "用 $codex-vibecoding-cc-enhenced 把 Claude Code 在 vibe coding 上的优势翻译成 Codex-native 增强方案。"
+  default_prompt: "用 $codex-vibecoding-cc-enhanced 把 Claude Code 在 vibe coding 上的优势翻译成 Codex-native 增强方案。"
